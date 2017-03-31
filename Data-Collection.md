@@ -5,4 +5,6 @@ The `page-reload` [Shield study](https://wiki.mozilla.org/Firefox/Shield/Shield_
 - whether the page has HTML5 video or flash objects in it
 - participant's interaction with the prompts
 
+NOTE: in private browsing mode no data is collected
+
 The collected data is transferred through Shield [Telemetry](https://wiki.mozilla.org/Telemetry) pings to Mozilla along with the usual [environment ping](http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/data/environment.html) data from Telemetry. 
